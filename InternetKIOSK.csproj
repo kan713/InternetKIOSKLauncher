@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>$(VersionPrefix)</Version>
+    <Company>Null</Company>
+    <Description>InternetKIOSK専用に構築用の支援ツール</Description>
+    <Copyright>制作者に帰属</Copyright>
+  </PropertyGroup>
+
+</Project>
